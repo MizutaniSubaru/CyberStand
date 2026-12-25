@@ -1,0 +1,9 @@
+# 隐私语料与本地脱敏词表（严禁提交到远程）
+cyber_twin_corpus.jsonl
+output/
+config/sensitive_words.json
+*.db
+*.sqlite
+__pycache__/
+*.pyc
+.DS_Store
